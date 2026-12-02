@@ -944,7 +944,7 @@ main.container {
 .cat-rag { background-color: rgba(52, 211, 153, 0.14); color: var(--accent-emerald); border: 1px solid rgba(52, 211, 153, 0.35); }
 .cat-cv { background-color: rgba(96, 193, 240, 0.14); color: var(--accent-cyan); border: 1px solid rgba(96, 193, 240, 0.35); }
 .cat-data { background-color: rgba(250, 170, 62, 0.14); color: var(--accent-amber); border: 1px solid rgba(250, 170, 62, 0.35); }
-.cat-ml { background-color: rgba(157, 78, 221, 0.14); color: #c084fc; border: 1px solid rgba(157, 78, 221, 0.35); }
+.cat-ml, .cat-apps { background-color: rgba(157, 78, 221, 0.14); color: #c084fc; border: 1px solid rgba(157, 78, 221, 0.35); }
 
 .card-header h3 {
     font-size: 1.25rem;

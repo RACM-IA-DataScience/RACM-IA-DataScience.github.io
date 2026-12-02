@@ -112,29 +112,30 @@
     <section class="controles-proyectos">
         <div class="search-box">
             <span class="search-icon">🔍</span>
-            <input type="text" id="buscadorProyectos" placeholder="Buscar por tecnología o concepto (ej. Docker, LangGraph, TensorFlow, KDD, MLOps, FastAPI, FAISS)...">
+            <input type="text" id="buscadorProyectos" placeholder="Buscar por tecnología o concepto (ej. PyTorch, Docker, LangGraph, Kotlin, Prophet, FastAPI, KDD, React)...">
         </div>
         <div class="filtro-tabs">
-            <button class="filtro-btn active" data-categoria="todos">Todos los Destacados (10)</button>
-            <button class="filtro-btn" data-categoria="mlops">MLOps & Producción</button>
-            <button class="filtro-btn" data-categoria="genai">IA Generativa & Agentes</button>
-            <button class="filtro-btn" data-categoria="cv">Visión por Computadora & Salud</button>
-            <button class="filtro-btn" data-categoria="data">Ingeniería de Datos & KDD</button>
+            <button class="filtro-btn active" data-categoria="todos">Todos (26)</button>
+            <button class="filtro-btn" data-categoria="genai">IA Generativa & Agentes (5)</button>
+            <button class="filtro-btn" data-categoria="mlops">MLOps & Pronóstico (4)</button>
+            <button class="filtro-btn" data-categoria="cv">Visión & Deep Learning (5)</button>
+            <button class="filtro-btn" data-categoria="data">Datos & KDD (5)</button>
+            <button class="filtro-btn" data-categoria="apps">Full-Stack & Apps (7)</button>
         </div>
     </section>
 
-    <!-- GRID DE PROYECTOS DESTACADOS SELECCIONADOS -->
+    <!-- GRID DE PROYECTOS DESTACADOS SINCRONIZADOS CON GITHUB -->
     <section class="proyectos-grid" id="gridDestacados">
 
-        <!-- PROYECTO 1: MLOps Churn -->
-        <article class="proyecto-card" data-categoria="mlops" data-keywords="python fastapi docker mlops dvc mlflow scikit-learn telecomunicaciones ci/cd pytest produccion">
+        <!-- PROYECTO 1: churn-mlops-project -->
+        <article class="proyecto-card" data-categoria="mlops" data-keywords="python fastapi docker mlops dvc mlflow scikit-learn telecomunicaciones telecom ci/cd pytest produccion production churn">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-mlops">MLOps & Producción</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/churn-mlops-project" target="_blank" rel="noopener noreferrer">Telecom Churn MLOps Pipeline</a></h3>
                 </div>
                 <p class="card-desc">
-                    Pipeline productivo y modular para predicción de abandono de clientes en telecomunicaciones. Integra versionado de datos con <strong>DVC</strong>, experiment tracking con <strong>MLflow</strong>, pipeline de CI/CD con <strong>pytest/pre-commit</strong> y una API REST en <strong>FastAPI</strong> empaquetada en contenedor <strong>Docker</strong>.
+                    Pipeline productivo y modular para predicción de abandono de clientes en telecomunicaciones. Integra versionado de datos con <strong>DVC</strong>, experiment tracking con <strong>MLflow</strong>, CI/CD automatizado con <strong>pytest/pre-commit</strong> y una API REST en <strong>FastAPI</strong> contenerizada en <strong>Docker</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">Python</span>
@@ -151,15 +152,63 @@
             </div>
         </article>
 
-        <!-- PROYECTO 2: Agente Ventas LangGraph -->
-        <article class="proyecto-card" data-categoria="genai" data-keywords="python langgraph gemini postgresql agentic ai agentes llm tool calling ai studio">
+        <!-- PROYECTO 2: CNN_Pokemon -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch cnn computer vision deep learning pokemon clasificacion multiclase 150 clases zero-leakage vision computadoras jupyter">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-genai">IA Generativa & Agentes</span>
+                    <span class="card-categoria cat-cv">Visión por Computadora & PyTorch</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/CNN_Pokemon" target="_blank" rel="noopener noreferrer">Clasificación de Pokémon (150 Clases) con CNN en PyTorch</a></h3>
+                </div>
+                <p class="card-desc">
+                    Arquitectura modular en <strong>PyTorch</strong> para clasificación multiclase de <strong>150 especies de Pokémon (Gen 1)</strong> con partición estricta <em>Zero-Leakage</em>. Alcanzó <strong>93.86% Test Top-1</strong> y <strong>99.22% Test Top-5</strong> superando ampliamente el baseline <code>TinyVGG</code>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">PyTorch</span>
+                    <span class="tech-pill">CNN</span>
+                    <span class="tech-pill">Computer Vision</span>
+                    <span class="tech-pill">93.86% Top-1</span>
+                    <span class="tech-pill">Zero-Leakage</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/CNN_Pokemon" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 3: DeepMidi_LSTM_Generacion_Musical -->
+        <article class="proyecto-card" data-categoria="genai" data-keywords="pytorch lstm rnn generacion musical musiclm midi miditok symusic remi deep learning generativo generative ai python">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-genai">Deep Learning Generativo & LSTM</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/DeepMidi_LSTM_Generacion_Musical" target="_blank" rel="noopener noreferrer">DeepMidi-LSTM: Generación Musical Simbólica</a></h3>
+                </div>
+                <p class="card-desc">
+                    Sistema integral de aprendizaje profundo para procesamiento simbólico MIDI, auditoría algorítmica y tokenización causal <strong>REMI</strong>. Entrena un modelo de lenguaje musical estrictamente <strong>LSTM (MusicLM)</strong> en <strong>PyTorch 2.x</strong> con <strong>MidiTok</strong> y <strong>Symusic</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">PyTorch 2.x</span>
+                    <span class="tech-pill">LSTM</span>
+                    <span class="tech-pill">MidiTok</span>
+                    <span class="tech-pill">Symusic</span>
+                    <span class="tech-pill">REMI</span>
+                    <span class="tech-pill">Generative AI</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/DeepMidi_LSTM_Generacion_Musical" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 4: agente_ventas -->
+        <article class="proyecto-card" data-categoria="genai" data-keywords="python langgraph gemini postgresql agentic ai agentes llm tool calling ventas sales ai studio langchain">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-agents">IA Generativa & Agentes</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/agente_ventas" target="_blank" rel="noopener noreferrer">Agente Inteligente de Ventas con LangGraph</a></h3>
                 </div>
                 <p class="card-desc">
-                    Agente conversacional autónomo para prospección comercial y ventas guiadas. Orquestado con grafos de estado adaptativos (<strong>LangGraph</strong>), el modelo <strong>Google Gemini Pro</strong>, ejecución autónoma de herramientas (Tool Calling) y persistencia de memoria contextual en <strong>PostgreSQL</strong>.
+                    Agente conversacional autónomo para prospección comercial y ventas guiadas. Orquestado con grafos de estado adaptativos (<strong>LangGraph</strong>), impulsado por <strong>Google Gemini</strong>, ejecución autónoma de herramientas (<em>Tool Calling</em>) y memoria persistente en <strong>PostgreSQL</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">LangGraph</span>
@@ -175,15 +224,15 @@
             </div>
         </article>
 
-        <!-- PROYECTO 3: DocuMind AI RAG -->
-        <article class="proyecto-card" data-categoria="genai" data-keywords="python rag gemini faiss fastapi streamlit embeddings llm documentos pdf vector db">
+        <!-- PROYECTO 5: DocuMind_AI -->
+        <article class="proyecto-card" data-categoria="genai" data-keywords="python rag gemini faiss fastapi streamlit embeddings llm documentos pdf docx vector db enterprise">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-genai">IA Generativa & RAG</span>
+                    <span class="card-categoria cat-rag">IA Generativa & RAG</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/DocuMind_AI" target="_blank" rel="noopener noreferrer">DocuMind AI: Motor RAG Empresarial</a></h3>
                 </div>
                 <p class="card-desc">
-                    Sistema avanzado de Retrieval-Augmented Generation (<strong>RAG</strong>) para extracción de conocimiento en documentos (PDF, DOCX, TXT). Arquitectura desacoplada con backend en <strong>FastAPI</strong>, base vectorial <strong>FAISS</strong> persistente en disco y frontend interactivo en <strong>Streamlit</strong> con citas por archivo y página.
+                    Sistema avanzado de <em>Retrieval-Augmented Generation</em> (<strong>RAG</strong>) para consultar documentos (PDF, DOCX, TXT) en lenguaje natural. Arquitectura desacoplada con backend en <strong>FastAPI</strong>, base vectorial <strong>FAISS</strong> persistente en disco y frontend interactivo en <strong>Streamlit</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">Google Gemini</span>
@@ -199,15 +248,112 @@
             </div>
         </article>
 
-        <!-- PROYECTO 4: Sistema Clínico & Airflow -->
-        <article class="proyecto-card" data-categoria="mlops" data-keywords="python apache airflow postgresql docker fastapi streamlit scikit-learn salud clinica random forest wsl2">
+        <!-- PROYECTO 6: AI-CodeAuditor -->
+        <article class="proyecto-card" data-categoria="genai" data-keywords="typescript python fastapi celery redis postgresql langchain ollama llama3 gemini openai nextjs devsecops auditoria codigo pull requests">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-genai">DevSecOps & Auditoría con LLMs</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/AI-CodeAuditor" target="_blank" rel="noopener noreferrer">AI-CodeAuditor: Auditoría Inteligente de Código</a></h3>
+                </div>
+                <p class="card-desc">
+                    Plataforma automatizada de <strong>DevSecOps</strong> para inspeccionar <em>Pull Requests</em> de GitHub y código fuente en tiempo real. Combina arquitectura asíncrona por eventos (<strong>FastAPI + Celery + Redis + PostgreSQL</strong>), <strong>LangChain</strong> (Llama 3 / Gemini / OpenAI) y panel en <strong>Next.js</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">FastAPI</span>
+                    <span class="tech-pill">Celery</span>
+                    <span class="tech-pill">Redis</span>
+                    <span class="tech-pill">LangChain</span>
+                    <span class="tech-pill">Next.js</span>
+                    <span class="tech-pill">TypeScript</span>
+                    <span class="tech-pill">PostgreSQL</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/AI-CodeAuditor" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 7: KDD_Process_for_Automated_Credit_Card_Fraud_Detection -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python jupyter kdd fraude tarjetas credit card fraud detection anomalias data mining machine learning reglas decision 2026">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-data">Minería de Datos & KDD (7 Etapas)</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/KDD_Process_for_Automated_Credit_Card_Fraud_Detection" target="_blank" rel="noopener noreferrer">Proceso KDD: Detección de Fraude en Tarjetas</a></h3>
+                </div>
+                <p class="card-desc">
+                    Implementación de extremo a extremo de las <strong>7 etapas del proceso KDD</strong> sobre el <em>Credit Card Fraud Detection Dataset 2026</em>. Descubre patrones anómalos y reglas de decisión accionables para mitigar fraude bancario automatizado.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">KDD 7 Stages</span>
+                    <span class="tech-pill">Anomaly Detection</span>
+                    <span class="tech-pill">Data Mining</span>
+                    <span class="tech-pill">Scikit-Learn</span>
+                    <span class="tech-pill">Jupyter</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/KDD_Process_for_Automated_Credit_Card_Fraud_Detection" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 8: lung-pathology-ai -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="tensorflow keras mobilenetv2 deep learning computer vision transfer learning streamlit gradio rayos x chest xray neumonia covid-19 salud">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-cv">Visión por Computadora & Salud</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/lung-pathology-ai" target="_blank" rel="noopener noreferrer">Lung Pathology AI: Detección Torácica</a></h3>
+                </div>
+                <p class="card-desc">
+                    Diagnóstico asistido por Deep Learning en radiografías de tórax (X-Rays). Discrimina tejido pulmonar sano, neumonía bacteriana, viral y COVID-19 usando <strong>MobileNetV2</strong> con <strong>Transfer Learning</strong> e interfaz interactiva en <strong>Gradio / Streamlit</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">TensorFlow</span>
+                    <span class="tech-pill">Keras</span>
+                    <span class="tech-pill">MobileNetV2</span>
+                    <span class="tech-pill">Transfer Learning</span>
+                    <span class="tech-pill">Gradio</span>
+                    <span class="tech-pill">Streamlit</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/lung-pathology-ai" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 9: MediRemind -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="kotlin android jetpack compose material 3 room openfda api gps geofencing salud adherencia medicamentos app movil mobile">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">Android Nativo & HealthTech</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/MediRemind" target="_blank" rel="noopener noreferrer">MediRemind: Asistente de Medicamentos Android</a></h3>
+                </div>
+                <p class="card-desc">
+                    Aplicación móvil nativa construida con <strong>Kotlin</strong> y <strong>Jetpack Compose (Material 3)</strong> para mejorar la adherencia terapéutica. Integra alarmas exactas inmunes a <em>Doze Mode</em>, base farmacológica híbrida (<strong>Room + OpenFDA API</strong>) y radar GPS con geovallas de farmacias.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Kotlin</span>
+                    <span class="tech-pill">Jetpack Compose</span>
+                    <span class="tech-pill">Material 3</span>
+                    <span class="tech-pill">Room DB</span>
+                    <span class="tech-pill">OpenFDA API</span>
+                    <span class="tech-pill">GPS</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/MediRemind" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 10: Sistema_Predictivo_de_Respuesta_Metabolica_y_Nutricion_Clinica -->
+        <article class="proyecto-card" data-categoria="mlops" data-keywords="python apache airflow postgresql docker fastapi streamlit scikit-learn salud clinica nutricion microbioma random forest mlops">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-mlops">MLOps & Salud Predictiva</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/Sistema_Predictivo_de_Respuesta_Metabolica_y_Nutricion_Clinica" target="_blank" rel="noopener noreferrer">Plataforma Predictiva Metabólica & Clínica</a></h3>
                 </div>
                 <p class="card-desc">
-                    Plataforma End-to-End para predecir cuadros clínicos gastrointestinales a partir de biomarcadores y métricas nutricionales. Integra base relacional normalizada en <strong>PostgreSQL 16</strong>, orquestación de reentrenamientos periódicos con <strong>Apache Airflow</strong> en <strong>Docker</strong> y servicio de inferencia en <strong>FastAPI</strong>.
+                    Plataforma End-to-End para predecir cuadros clínicos gastrointestinales desde biomarcadores inflamatorios y microbioma intestinal. Integra <strong>PostgreSQL 16</strong>, orquestación de reentrenamiento con <strong>Apache Airflow</strong> en <strong>Docker</strong> e inferencia en <strong>FastAPI</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">Apache Airflow</span>
@@ -223,39 +369,39 @@
             </div>
         </article>
 
-        <!-- PROYECTO 5: Lung Pathology AI -->
-        <article class="proyecto-card" data-categoria="cv" data-keywords="tensorflow keras mobilenetv2 deep learning computer vision transfer learning streamlit rayos x neumonia covid-19 salud">
+        <!-- PROYECTO 11: pronostico-demanda -->
+        <article class="proyecto-card" data-categoria="mlops" data-keywords="python prophet sarimax statsmodels scikit-learn random forest k-means pca inferencia bayesiana streamlit plotly sqlite mongodb series tiempo forecasting">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-cv">Visión por Computadora & Salud</span>
-                    <h3><a href="https://github.com/RACM-IA-DataScience/lung-pathology-ai" target="_blank" rel="noopener noreferrer">Lung Pathology AI: Detección Torácica</a></h3>
+                    <span class="card-categoria cat-mlops">Forecasting & Series Temporales</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/pronostico-demanda" target="_blank" rel="noopener noreferrer">Sistema Unificado de Pronóstico de la Demanda</a></h3>
                 </div>
                 <p class="card-desc">
-                    Diagnóstico asistido por Deep Learning en radiografías de tórax (X-Rays). Clasifica entre tejido pulmonar sano, neumonía bacteriana, viral y COVID-19 utilizando arquitectura convolucional <strong>MobileNetV2</strong> con <strong>Transfer Learning</strong> y despliegue interactivo en <strong>Streamlit</strong>.
+                    Hub analítico empresarial para planificación estratégica y pronóstico de demanda (Grupo Collins). Combina <strong>Prophet</strong>, <strong>SARIMAX</strong>, <strong>Random Forest</strong>, clustering (<strong>K-Means/PCA</strong>), inferencia bayesiana y almacenamiento híbrido <strong>SQLite + MongoDB</strong> con UI en <strong>Streamlit/Plotly</strong>.
                 </p>
                 <div class="card-techs">
-                    <span class="tech-pill">TensorFlow</span>
-                    <span class="tech-pill">Keras</span>
-                    <span class="tech-pill">MobileNetV2</span>
-                    <span class="tech-pill">Transfer Learning</span>
+                    <span class="tech-pill">Prophet</span>
+                    <span class="tech-pill">SARIMAX</span>
+                    <span class="tech-pill">Scikit-Learn</span>
+                    <span class="tech-pill">Bayesian Inference</span>
+                    <span class="tech-pill">MongoDB</span>
                     <span class="tech-pill">Streamlit</span>
-                    <span class="tech-pill">Deep Learning</span>
                 </div>
             </div>
             <div class="card-actions">
-                <a href="https://github.com/RACM-IA-DataScience/lung-pathology-ai" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+                <a href="https://github.com/RACM-IA-DataScience/pronostico-demanda" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
             </div>
         </article>
 
-        <!-- PROYECTO 6: Clasificador de Mastografías -->
-        <article class="proyecto-card" data-categoria="cv" data-keywords="computer vision deep learning keras tensorflow python mastografias calcificaciones salud oncologia">
+        <!-- PROYECTO 12: mammogram-abnormality-classifier -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="computer vision deep learning keras tensorflow python mastografias mammogram calcificaciones cancer mama salud oncologia healthcare">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-cv">Visión por Computadora & Oncología</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/mammogram-abnormality-classifier" target="_blank" rel="noopener noreferrer">Clasificador de Anomalías en Mastografías</a></h3>
                 </div>
                 <p class="card-desc">
-                    Sistema de visión computacional especializado en procesamiento de mastografías para detección, segmentación y clasificación automatizada de calcificaciones, masas sospechosas y tejido mamario normal para soporte en tamizaje preventivo.
+                    Sistema de visión computacional especializado en mastografías para detección, segmentación y clasificación automatizada de calcificaciones, masas sospechosas y tejido mamario normal para soporte en tamizaje preventivo.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">TensorFlow</span>
@@ -270,15 +416,15 @@
             </div>
         </article>
 
-        <!-- PROYECTO 7: Fraude Bancario KDD -->
-        <article class="proyecto-card" data-categoria="data" data-keywords="python kdd fraude bancario anomalias machine learning finanzas reglas de decision jupyter">
+        <!-- PROYECTO 13: Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python kdd fraude bancario anomalias machine learning finanzas tiempo real reglas de decision escalabilidad">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-data">Fintech & Detección de Fraude</span>
-                    <h3><a href="https://github.com/RACM-IA-DataScience/Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real" target="_blank" rel="noopener noreferrer">Detección de Fraude y Reglas KDD</a></h3>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real" target="_blank" rel="noopener noreferrer">Detección de Fraude en Tiempo Real & Reglas KDD</a></h3>
                 </div>
                 <p class="card-desc">
-                    Implementación rigurosa de las 7 etapas del ciclo de vida <strong>KDD (Knowledge Discovery in Databases)</strong> sobre transacciones financieras masivas. Incluye aislamiento de anomalías estadísticas, balanceo de clases extremas y generación de reglas heurísticas accionables.
+                    Ciclo de vida completo de <strong>Knowledge Discovery in Databases (KDD - 8 Etapas)</strong> sobre transacciones financieras masivas. Incluye aislamiento de anomalías estadísticas, balanceo extremo y reglas heurísticas de decisión escalables.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">KDD Lifecycle</span>
@@ -293,15 +439,15 @@
             </div>
         </article>
 
-        <!-- PROYECTO 8: Movie Data Medallion Architecture -->
-        <article class="proyecto-card" data-categoria="data" data-keywords="python medallion data engineering raw bronze silver gold etl data pipeline big data">
+        <!-- PROYECTO 14: movie-data-engineering-medallion -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python medallion data engineering raw bronze silver gold etl elt data pipeline big data 100k registros peliculas">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-data">Ingeniería de Datos & Big Data</span>
-                    <h3><a href="https://github.com/RACM-IA-DataScience/movie-data-engineering-medallion" target="_blank" rel="noopener noreferrer">Pipeline Medallion Architecture (100k Records)</a></h3>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/movie-data-engineering-medallion" target="_blank" rel="noopener noreferrer">Pipeline Medallion Architecture (100k Registros)</a></h3>
                 </div>
                 <p class="card-desc">
-                    Pipeline de ingeniería de datos estructurado bajo la <strong>Arquitectura Medallion</strong> (Raw → Bronze → Silver → Gold → ML). Diseñado para ingesta, curaduría, deduplicación, validación de esquemas y generación de capas analíticas optimizadas para modelado predictivo.
+                    Pipeline de ingeniería de datos bajo la <strong>Arquitectura Medallion</strong> (Raw &rarr; Bronze &rarr; Silver &rarr; Gold &rarr; ML) para procesamiento distribuido simulado de 100,000 registros con curaduría, deduplicación y validación de esquemas.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">Medallion Arch</span>
@@ -316,15 +462,15 @@
             </div>
         </article>
 
-        <!-- PROYECTO 9: Evolución de Chatbots -->
-        <article class="proyecto-card" data-categoria="genai" data-keywords="python langchain langgraph qdrant flask ollama chatbots rag state graph">
+        <!-- PROYECTO 15: Desarrollo-de-Chatbots -->
+        <article class="proyecto-card" data-categoria="genai" data-keywords="python langchain langgraph qdrant flask ollama chatbots rag state graph reglas difflib yaml">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-genai">IA Conversacional & Grafos</span>
+                    <span class="card-categoria cat-agents">IA Conversacional & Grafos</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/Desarrollo-de-Chatbots" target="_blank" rel="noopener noreferrer">Evolución de Chatbots: Reglas a LangGraph</a></h3>
                 </div>
                 <p class="card-desc">
-                    Suite arquitectónica que ilustra la evolución conversacional completa: motores deterministas difusos (`difflib`), flujos declarativos en YAML, pipelines RAG con bases vectoriales <strong>Qdrant</strong> y máquinas de estado complejas en <strong>LangGraph</strong> con gateway en <strong>Flask</strong>.
+                    Suite arquitectónica que recorre toda la evolución conversacional: motores deterministas difusos (<code>difflib</code>), flujos declarativos YAML, pipelines RAG con <strong>Qdrant</strong> y grafos de estado en <strong>LangGraph</strong> con gateway híbrido en <strong>Flask</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">LangChain</span>
@@ -339,18 +485,42 @@
             </div>
         </article>
 
-        <!-- PROYECTO 10: CleanData AI Platform -->
-        <article class="proyecto-card" data-categoria="data" data-keywords="javascript typescript react vite full-stack saas eda data cleaning estadistica csv">
+        <!-- PROYECTO 16: cotizadora-app -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="typescript react nodejs express sqlite drizzle orm tailwindcss google gemini search grounding pdf construccion cotizaciones full-stack">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-data">Full-Stack SaaS para Datos</span>
-                    <h3><a href="https://github.com/RACM-IA-DataScience/cleandata-ai-platform" target="_blank" rel="noopener noreferrer">CleanData AI Platform: SaaS de Limpieza & EDA</a></h3>
+                    <span class="card-categoria cat-apps">Full-Stack & Gemini Grounding</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/cotizadora-app" target="_blank" rel="noopener noreferrer">CotizaObra: Motor de Cotización con Google Gemini</a></h3>
                 </div>
                 <p class="card-desc">
-                    Plataforma SaaS moderna para automatizar la estandarización, imputación estadística (media/moda), acotamiento de valores atípicos mediante rango intercuartílico (IQR) y visualización exploratoria instantánea de datasets tabulares sin escribir código.
+                    Plataforma Full-Stack para ingeniería civil y construcción que busca precios reales de materiales en México con <strong>Google Gemini + Search Grounding</strong>, arma presupuestos interactivos y exporta cotizaciones en PDF sobre <strong>React, Express y Drizzle ORM</strong>.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">TypeScript</span>
+                    <span class="tech-pill">React</span>
+                    <span class="tech-pill">Google Gemini</span>
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill">Drizzle ORM</span>
+                    <span class="tech-pill">TailwindCSS</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/cotizadora-app" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 17: cleandata-ai-platform -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="javascript typescript react vite full-stack saas eda data cleaning limpieza estadistica csv iqr">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">Full-Stack SaaS para Datos</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/cleandata-ai-platform" target="_blank" rel="noopener noreferrer">CleanData AI Platform: SaaS de Limpieza & EDA</a></h3>
+                </div>
+                <p class="card-desc">
+                    Plataforma SaaS Full-Stack para automatizar el preprocesamiento, imputación estadística, detección de valores atípicos por rango intercuartílico (IQR) y visualización exploratoria instantánea de archivos CSV sin escribir código.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">JavaScript</span>
                     <span class="tech-pill">React</span>
                     <span class="tech-pill">Vite</span>
                     <span class="tech-pill">EDA Automation</span>
@@ -359,6 +529,213 @@
             </div>
             <div class="card-actions">
                 <a href="https://github.com/RACM-IA-DataScience/cleandata-ai-platform" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 18: Clasificacion-Biomecanica-de-Flexiones -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="computer vision deep learning biomecanica pose estimation postura flexiones video vision artificial python">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-cv">Visión Artificial & Biomecánica</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Clasificacion-Biomecanica-de-Flexiones" target="_blank" rel="noopener noreferrer">Clasificación Biomecánica y Postural en Video</a></h3>
+                </div>
+                <p class="card-desc">
+                    Sistema inteligente de visión artificial y aprendizaje profundo para análisis biomecánico, seguimiento postural de articulaciones y clasificación automatizada de flexiones de pecho en secuencias de video.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Computer Vision</span>
+                    <span class="tech-pill">Deep Learning</span>
+                    <span class="tech-pill">Pose Analysis</span>
+                    <span class="tech-pill">Video Analytics</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/Clasificacion-Biomecanica-de-Flexiones" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 19: Clasificador-de-Animales -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch deep learning computer vision streamlit clasificador animales imagenes python web app">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-cv">Deep Learning & Computer Vision</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Clasificador-de-Animales" target="_blank" rel="noopener noreferrer">Clasificador de Especies Animales con PyTorch</a></h3>
+                </div>
+                <p class="card-desc">
+                    Modelo de visión por computadora basado en <strong>PyTorch</strong> para identificar y clasificar especies animales a partir de imágenes cargadas por el usuario mediante una aplicación web interactiva en <strong>Streamlit</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">PyTorch</span>
+                    <span class="tech-pill">Deep Learning</span>
+                    <span class="tech-pill">Computer Vision</span>
+                    <span class="tech-pill">Streamlit</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/Clasificador-de-Animales" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 20: IA-Empresas-EU-Pipeline -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python data engineering pipeline union europea eu adopcion ia api serving capas raw analytics jupyter">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-data">Ingeniería de Datos & Serving</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/IA-Empresas-EU-Pipeline" target="_blank" rel="noopener noreferrer">Pipeline de Datos: Adopción de IA en la UE (2021-2023)</a></h3>
+                </div>
+                <p class="card-desc">
+                    Arquitectura de datos End-to-End por capas que abarca desde la ingesta cruda (<em>RAW</em>) y transformación curada hasta la exposición de métricas sobre la adopción de Inteligencia Artificial en empresas europeas mediante una <strong>API de Serving</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Data Engineering</span>
+                    <span class="tech-pill">Layered Pipeline</span>
+                    <span class="tech-pill">Serving API</span>
+                    <span class="tech-pill">Jupyter</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/IA-Empresas-EU-Pipeline" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 21: Analisis-Epidemiologico-ENSANUT -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python pandas numpy estadistica epidemiologia ensanut salud publica obesidad azucar microdatos mexico">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-data">Analítica de Salud Pública</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Analisis-Epidemiologico-ENSANUT" target="_blank" rel="noopener noreferrer">Análisis Epidemiológico Poblacional (ENSANUT)</a></h3>
+                </div>
+                <p class="card-desc">
+                    Estudio observacional sobre microdatos oficiales de la <strong>ENSANUT</strong> en México. Evalúa la correlación estructural entre hábitos de consumo de azúcar y prevalencia de enfermedades crónicas no transmisibles a escala macropoblacional.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Pandas</span>
+                    <span class="tech-pill">NumPy</span>
+                    <span class="tech-pill">Epidemiology</span>
+                    <span class="tech-pill">Statistical Analysis</span>
+                    <span class="tech-pill">Python</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/Analisis-Epidemiologico-ENSANUT" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 22: EDA-clasificacion-de-vinos-y-modularizacion -->
+        <article class="proyecto-card" data-categoria="mlops" data-keywords="python scikit-learn eda modularizacion machine learning clasificacion multiclase vinos reproducibilidad">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-mlops">Ingeniería de ML & Modularización</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/EDA-clasificacion-de-vinos-y-modularizacion" target="_blank" rel="noopener noreferrer">Pipeline Modular de ML & Clasificación Multiclase</a></h3>
+                </div>
+                <p class="card-desc">
+                    Flujo reproducible y modular en Python que separa rigurosamente el análisis exploratorio (EDA), ajuste de hiperparámetros, selección de clasificadores y validación de prueba sobre variables físico-químicas.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Python</span>
+                    <span class="tech-pill">Scikit-Learn</span>
+                    <span class="tech-pill">Modular ML</span>
+                    <span class="tech-pill">EDA</span>
+                    <span class="tech-pill">Multiclass</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/EDA-clasificacion-de-vinos-y-modularizacion" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 23: Mind-Patch -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="javascript ia cognitiva tamizaje digital salud mental healthtech web app deteccion temprana">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">HealthTech & IA Cognitiva</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Mind-Patch" target="_blank" rel="noopener noreferrer">Mind-Patch: Tamizaje Digital y Fortalecimiento Cognitivo</a></h3>
+                </div>
+                <p class="card-desc">
+                    Plataforma web de tamizaje digital enfocada en la detección temprana y el fortalecimiento cognitivo asistido por Inteligencia Artificial, con arquitectura documentada para seguimiento interactivo.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">JavaScript</span>
+                    <span class="tech-pill">Cognitive AI</span>
+                    <span class="tech-pill">HealthTech</span>
+                    <span class="tech-pill">Digital Screening</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/Mind-Patch" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 24: eventos-app -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="javascript react 19 vite 8 react router jspdf nodejs express 5 postgresql sqlite jwt bcrypt crm eventos cotizaciones">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">Full-Stack Empresarial & CRM</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/eventos-app" target="_blank" rel="noopener noreferrer">Sistema Integral de Gestión de Eventos y Cotizaciones</a></h3>
+                </div>
+                <p class="card-desc">
+                    Aplicación Full-Stack para productoras y recintos de eventos. Incluye CRM de clientes, catálogo de locaciones, calendario con <strong>detección automática de conflictos de horario</strong>, generación de PDF (<strong>jsPDF</strong>) y seguridad <strong>JWT/Bcrypt</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">React 19</span>
+                    <span class="tech-pill">Vite 8</span>
+                    <span class="tech-pill">Express 5</span>
+                    <span class="tech-pill">PostgreSQL</span>
+                    <span class="tech-pill">JWT</span>
+                    <span class="tech-pill">jsPDF</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/eventos-app" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 25: bazar-online -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="javascript react 19 vite 8 lucide css3 glassmorphism ecommerce spa tienda online carrito">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">E-Commerce SPA & UI Moderna</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/bazar-online" target="_blank" rel="noopener noreferrer">Aura Bazar: Tienda E-Commerce en React 19</a></h3>
+                </div>
+                <p class="card-desc">
+                    Single Page Application (SPA) de comercio electrónico construida con <strong>React 19</strong> y <strong>Vite 8</strong>. Destaca por su estética glassmorphism, iluminación ambiental dinámica y carrito lateral reactivo en tiempo real.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">React 19</span>
+                    <span class="tech-pill">Vite 8</span>
+                    <span class="tech-pill">Lucide React</span>
+                    <span class="tech-pill">Glassmorphism</span>
+                    <span class="tech-pill">SPA</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/bazar-online" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 26: Slots -->
+        <article class="proyecto-card" data-categoria="apps" data-keywords="python pygame tkinter pillow simulador 60 fps casino graficos arquitectura motor dual desktop">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-apps">Simulación Gráfica & Motor Dual</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/Slots" target="_blank" rel="noopener noreferrer">Gemini Royal Slots 5×4 HD (Pygame + Tkinter)</a></h3>
+                </div>
+                <p class="card-desc">
+                    Simulador de escritorio de arquitectura dual en <strong>Python</strong>: motor HD a <strong>60 FPS en Pygame</strong> con física de partículas y trazado de líneas ganadoras, unificado con una edición clásica en <strong>Tkinter + Pillow</strong>.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">Python</span>
+                    <span class="tech-pill">Pygame 60 FPS</span>
+                    <span class="tech-pill">Tkinter</span>
+                    <span class="tech-pill">Pillow</span>
+                    <span class="tech-pill">Dual Engine</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/Slots" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Ver Repositorio &rarr;</a>
             </div>
         </article>
 
@@ -451,7 +828,7 @@
 
     // 2. EXPLORADOR DINÁMICO DE GITHUB
     const githubUsername = 'RACM-IA-DataScience';
-    const apiUrl = `https://api.github.com/users/${githubUsername}/repos?sort=updated&per_page=12`;
+    const apiUrl = `https://api.github.com/users/${githubUsername}/repos?sort=updated&per_page=100`;
 
     async function fetchRepos() {
         const container = document.getElementById('repositorios');
@@ -463,10 +840,11 @@
             const repos = await response.json();
             container.innerHTML = '';
 
-            // Filtrar forks y excluir el repo de perfil
+            // Filtrar forks y excluir el repo de perfil y del sitio web
+            const excluded = [githubUsername.toLowerCase(), `${githubUsername.toLowerCase()}.github.io`];
             const reposAMostrar = repos
-                .filter(repo => !repo.fork && repo.name.toLowerCase() !== githubUsername.toLowerCase())
-                .slice(0, 9);
+                .filter(repo => !repo.fork && !excluded.includes(repo.name.toLowerCase()))
+                .slice(0, 12);
 
             if (reposAMostrar.length === 0) {
                 container.innerHTML = '<p class="empty-state">No se encontraron repositorios adicionales disponibles.</p>';
@@ -477,12 +855,13 @@
                 const card = document.createElement('div');
                 card.className = 'repo-card';
 
-                const desc = repo.description || 'Repositorio de código abierto en IA y Ciencia de Datos.';
+                const desc = repo.description || 'Repositorio público de IA, Ciencia de Datos o Ingeniería de Software.';
                 const lang = repo.language || 'Python / AI';
                 const stars = repo.stargazers_count || 0;
                 const formattedDate = new Date(repo.updated_at).toLocaleDateString('es-ES', {
                     year: 'numeric',
-                    month: 'short'
+                    month: 'short',
+                    day: 'numeric'
                 });
 
                 card.innerHTML = `
@@ -506,7 +885,7 @@
                 <div class="empty-state">
                     <p style="margin-bottom: 1rem; color: #cbd5e1;">Consulta el catálogo completo de código y experimentos directamente en mi cuenta oficial:</p>
                     <a href="https://github.com/${githubUsername}?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-github">
-                        Explorar los 26+ Repositorios en GitHub &rarr;
+                        Explorar los 29+ Repositorios en GitHub &rarr;
                     </a>
                 </div>
             `;
