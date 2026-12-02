@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="img/readme_banner.png" alt="RACM — Artificial Intelligence & Data Science" width="100%" />
+</p>
+
 # RACM Inteligencia Artificial & Ciencia de Datos
 
 Sitio web oficial y plataforma corporativa de **RACM Inteligencia Artificial & Ciencia de Datos**, firma especializada en consultoría, ingeniería de software y despliegue de soluciones de inteligencia artificial productivas.
