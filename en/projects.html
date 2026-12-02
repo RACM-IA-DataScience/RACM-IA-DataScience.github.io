@@ -115,10 +115,10 @@
             <input type="text" id="buscadorProyectos" placeholder="Search by technology or concept (e.g. PyTorch, Docker, LangGraph, Kotlin, Prophet, FastAPI, KDD, React)...">
         </div>
         <div class="filtro-tabs">
-            <button class="filtro-btn active" data-categoria="todos">All Projects (26)</button>
+            <button class="filtro-btn active" data-categoria="todos">All Projects (27)</button>
             <button class="filtro-btn" data-categoria="genai">Generative AI & Agents (5)</button>
             <button class="filtro-btn" data-categoria="mlops">MLOps & Forecasting (4)</button>
-            <button class="filtro-btn" data-categoria="cv">Computer Vision & DL (5)</button>
+            <button class="filtro-btn" data-categoria="cv">Computer Vision & DL (6)</button>
             <button class="filtro-btn" data-categoria="data">Data & KDD (5)</button>
             <button class="filtro-btn" data-categoria="apps">Full-Stack & Apps (7)</button>
         </div>
@@ -127,7 +127,31 @@
     <!-- FEATURED PROJECTS GRID SYNCED WITH GITHUB -->
     <section class="proyectos-grid" id="gridDestacados">
 
-        <!-- PROYECTO 1: churn-mlops-project -->
+        <!-- PROYECTO 1: PyTorch-to-Object-Detection -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch torchvision ssd300 vgg16 object detection deteccion objetos pascal voc multiboxloss hard negative mining marimo webcam nms deep learning computer vision">
+            <div>
+                <div class="card-header">
+                    <span class="card-categoria cat-cv">Object Detection & PyTorch</span>
+                    <h3><a href="https://github.com/RACM-IA-DataScience/PyTorch-to-Object-Detection" target="_blank" rel="noopener noreferrer">Multi-Object Detection with SSD300 in PyTorch (Pascal VOC)</a></h3>
+                </div>
+                <p class="card-desc">
+                    Full implementation of <strong>Single Shot MultiBox Detector (SSD300)</strong> on <strong>Pascal VOC 2007+2012</strong> (26.29M params, 8,732 prior boxes, <code>MultiBoxLoss</code> with <em>Hard Negative Mining</em>, and <code>batched_nms</code>). Includes a reactive <strong>Marimo</strong> web app with live webcam capture and threshold controls.
+                </p>
+                <div class="card-techs">
+                    <span class="tech-pill">PyTorch</span>
+                    <span class="tech-pill">SSD300 / VGG-16</span>
+                    <span class="tech-pill">Pascal VOC</span>
+                    <span class="tech-pill">Marimo</span>
+                    <span class="tech-pill">Torchvision</span>
+                    <span class="tech-pill">Computer Vision</span>
+                </div>
+            </div>
+            <div class="card-actions">
+                <a href="https://github.com/RACM-IA-DataScience/PyTorch-to-Object-Detection" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">View Repository &rarr;</a>
+            </div>
+        </article>
+
+        <!-- PROYECTO 2: churn-mlops-project -->
         <article class="proyecto-card" data-categoria="mlops" data-keywords="python fastapi docker mlops dvc mlflow scikit-learn telecomunicaciones telecom ci/cd pytest produccion production churn">
             <div>
                 <div class="card-header">
@@ -152,7 +176,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 2: CNN_Pokemon -->
+        <!-- PROYECTO 3: CNN_Pokemon -->
         <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch cnn computer vision deep learning pokemon clasificacion multiclase 150 clases zero-leakage vision computadoras jupyter">
             <div>
                 <div class="card-header">
@@ -176,7 +200,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 3: DeepMidi_LSTM_Generacion_Musical -->
+        <!-- PROYECTO 4: DeepMidi_LSTM_Generacion_Musical -->
         <article class="proyecto-card" data-categoria="genai" data-keywords="pytorch lstm rnn generacion musical musiclm midi miditok symusic remi deep learning generativo generative ai python">
             <div>
                 <div class="card-header">
@@ -200,7 +224,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 4: agente_ventas -->
+        <!-- PROYECTO 5: agente_ventas -->
         <article class="proyecto-card" data-categoria="genai" data-keywords="python langgraph gemini postgresql agentic ai agentes llm tool calling ventas sales ai studio langchain">
             <div>
                 <div class="card-header">
@@ -224,7 +248,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 5: DocuMind_AI -->
+        <!-- PROYECTO 6: DocuMind_AI -->
         <article class="proyecto-card" data-categoria="genai" data-keywords="python rag gemini faiss fastapi streamlit embeddings llm documentos pdf docx vector db enterprise">
             <div>
                 <div class="card-header">
@@ -248,7 +272,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 6: AI-CodeAuditor -->
+        <!-- PROYECTO 7: AI-CodeAuditor -->
         <article class="proyecto-card" data-categoria="genai" data-keywords="typescript python fastapi celery redis postgresql langchain ollama llama3 gemini openai nextjs devsecops auditoria codigo pull requests">
             <div>
                 <div class="card-header">
@@ -273,7 +297,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 7: KDD_Process_for_Automated_Credit_Card_Fraud_Detection -->
+        <!-- PROYECTO 8: KDD_Process_for_Automated_Credit_Card_Fraud_Detection -->
         <article class="proyecto-card" data-categoria="data" data-keywords="python jupyter kdd fraude tarjetas credit card fraud detection anomalias data mining machine learning reglas decision 2026">
             <div>
                 <div class="card-header">
@@ -297,7 +321,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 8: lung-pathology-ai -->
+        <!-- PROYECTO 9: lung-pathology-ai -->
         <article class="proyecto-card" data-categoria="cv" data-keywords="tensorflow keras mobilenetv2 deep learning computer vision transfer learning streamlit gradio rayos x chest xray neumonia covid-19 salud">
             <div>
                 <div class="card-header">
@@ -321,7 +345,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 9: MediRemind -->
+        <!-- PROYECTO 10: MediRemind -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="kotlin android jetpack compose material 3 room openfda api gps geofencing salud adherencia medicamentos app movil mobile">
             <div>
                 <div class="card-header">
@@ -345,7 +369,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 10: Sistema_Predictivo_de_Respuesta_Metabolica_y_Nutricion_Clinica -->
+        <!-- PROYECTO 11: Sistema_Predictivo_de_Respuesta_Metabolica_y_Nutricion_Clinica -->
         <article class="proyecto-card" data-categoria="mlops" data-keywords="python apache airflow postgresql docker fastapi streamlit scikit-learn salud clinica nutricion microbioma random forest mlops">
             <div>
                 <div class="card-header">
@@ -369,7 +393,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 11: pronostico-demanda -->
+        <!-- PROYECTO 12: pronostico-demanda -->
         <article class="proyecto-card" data-categoria="mlops" data-keywords="python prophet sarimax statsmodels scikit-learn random forest k-means pca inferencia bayesiana streamlit plotly sqlite mongodb series tiempo forecasting">
             <div>
                 <div class="card-header">
@@ -393,7 +417,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 12: mammogram-abnormality-classifier -->
+        <!-- PROYECTO 13: mammogram-abnormality-classifier -->
         <article class="proyecto-card" data-categoria="cv" data-keywords="computer vision deep learning keras tensorflow python mastografias mammogram calcificaciones cancer mama salud oncologia healthcare">
             <div>
                 <div class="card-header">
@@ -416,22 +440,23 @@
             </div>
         </article>
 
-        <!-- PROYECTO 13: Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real -->
-        <article class="proyecto-card" data-categoria="data" data-keywords="python kdd fraude bancario anomalias machine learning finanzas tiempo real reglas de decision escalabilidad">
+        <!-- PROYECTO 14: Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real -->
+        <article class="proyecto-card" data-categoria="data" data-keywords="python kdd fraude bancario anomalias machine learning finanzas tiempo real reglas de decision escalabilidad airflow postgresql streamlit docker scikit-learn">
             <div>
                 <div class="card-header">
-                    <span class="card-categoria cat-data">Fintech & Fraud Detection</span>
+                    <span class="card-categoria cat-data">Fintech, KDD & Orchestration</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/Deteccion_Automatizada_de_Fraude_Descubrimiento_de_Anomalias_y_Reglas_de_Decision_Tiempo_Real" target="_blank" rel="noopener noreferrer">Real-Time Fraud Detection & KDD Decision Rules</a></h3>
                 </div>
                 <p class="card-desc">
-                    Complete <strong>Knowledge Discovery in Databases (8-Stage KDD)</strong> lifecycle on large-scale financial transactions. Features statistical anomaly isolation, extreme class balancing, and scalable heuristic decision rules.
+                    Complete <strong>8-Stage KDD</strong> lifecycle on large-scale financial transactions with a scalable stack: <strong>Apache Airflow 3</strong> orchestration, <strong>PostgreSQL</strong> storage, <strong>Scikit-Learn</strong> anomaly detection, <strong>Docker Compose</strong>, and an interactive <strong>Streamlit</strong> dashboard.
                 </p>
                 <div class="card-techs">
-                    <span class="tech-pill">KDD Lifecycle</span>
-                    <span class="tech-pill">Anomaly Detection</span>
-                    <span class="tech-pill">Data Mining</span>
-                    <span class="tech-pill">Machine Learning</span>
-                    <span class="tech-pill">Python</span>
+                    <span class="tech-pill">KDD 8 Stages</span>
+                    <span class="tech-pill">Apache Airflow</span>
+                    <span class="tech-pill">PostgreSQL</span>
+                    <span class="tech-pill">Docker</span>
+                    <span class="tech-pill">Streamlit</span>
+                    <span class="tech-pill">Scikit-Learn</span>
                 </div>
             </div>
             <div class="card-actions">
@@ -439,7 +464,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 14: movie-data-engineering-medallion -->
+        <!-- PROYECTO 15: movie-data-engineering-medallion -->
         <article class="proyecto-card" data-categoria="data" data-keywords="python medallion data engineering raw bronze silver gold etl elt data pipeline big data 100k registros peliculas">
             <div>
                 <div class="card-header">
@@ -462,7 +487,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 15: Desarrollo-de-Chatbots -->
+        <!-- PROYECTO 16: Desarrollo-de-Chatbots -->
         <article class="proyecto-card" data-categoria="genai" data-keywords="python langchain langgraph qdrant flask ollama chatbots rag state graph reglas difflib yaml">
             <div>
                 <div class="card-header">
@@ -485,7 +510,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 16: cotizadora-app -->
+        <!-- PROYECTO 17: cotizadora-app -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="typescript react nodejs express sqlite drizzle orm tailwindcss google gemini search grounding pdf construccion cotizaciones full-stack">
             <div>
                 <div class="card-header">
@@ -509,7 +534,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 17: cleandata-ai-platform -->
+        <!-- PROYECTO 18: cleandata-ai-platform -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="javascript typescript react vite full-stack saas eda data cleaning limpieza estadistica csv iqr">
             <div>
                 <div class="card-header">
@@ -532,7 +557,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 18: Clasificacion-Biomecanica-de-Flexiones -->
+        <!-- PROYECTO 19: Clasificacion-Biomecanica-de-Flexiones -->
         <article class="proyecto-card" data-categoria="cv" data-keywords="computer vision deep learning biomecanica pose estimation postura flexiones video vision artificial python">
             <div>
                 <div class="card-header">
@@ -555,22 +580,22 @@
             </div>
         </article>
 
-        <!-- PROYECTO 19: Clasificador-de-Animales -->
-        <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch deep learning computer vision streamlit clasificador animales imagenes python web app">
+        <!-- PROYECTO 20: Clasificador-de-Animales -->
+        <article class="proyecto-card" data-categoria="cv" data-keywords="pytorch torchvision opencv pillow deep learning computer vision transfer learning resnet efficientnet streamlit clasificador animales imagenes python web app">
             <div>
                 <div class="card-header">
                     <span class="card-categoria cat-cv">Deep Learning & Computer Vision</span>
                     <h3><a href="https://github.com/RACM-IA-DataScience/Clasificador-de-Animales" target="_blank" rel="noopener noreferrer">Animal Species Classifier with PyTorch</a></h3>
                 </div>
                 <p class="card-desc">
-                    <strong>PyTorch</strong>-based computer vision model designed to identify and classify animal species from user-uploaded images through an interactive <strong>Streamlit</strong> web interface.
+                    Computer vision model powered by <strong>PyTorch</strong>, <strong>Torchvision</strong> (CNN Transfer Learning), and <strong>OpenCV</strong> to identify animal species in real time through an interactive <strong>Streamlit</strong> web interface.
                 </p>
                 <div class="card-techs">
                     <span class="tech-pill">PyTorch</span>
-                    <span class="tech-pill">Deep Learning</span>
-                    <span class="tech-pill">Computer Vision</span>
+                    <span class="tech-pill">Torchvision</span>
+                    <span class="tech-pill">OpenCV</span>
+                    <span class="tech-pill">Transfer Learning</span>
                     <span class="tech-pill">Streamlit</span>
-                    <span class="tech-pill">Python</span>
                 </div>
             </div>
             <div class="card-actions">
@@ -578,7 +603,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 20: IA-Empresas-EU-Pipeline -->
+        <!-- PROYECTO 21: IA-Empresas-EU-Pipeline -->
         <article class="proyecto-card" data-categoria="data" data-keywords="python data engineering pipeline union europea eu adopcion ia api serving capas raw analytics jupyter">
             <div>
                 <div class="card-header">
@@ -601,7 +626,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 21: Analisis-Epidemiologico-ENSANUT -->
+        <!-- PROYECTO 22: Analisis-Epidemiologico-ENSANUT -->
         <article class="proyecto-card" data-categoria="data" data-keywords="python pandas numpy estadistica epidemiologia ensanut salud publica obesidad azucar microdatos mexico">
             <div>
                 <div class="card-header">
@@ -624,7 +649,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 22: EDA-clasificacion-de-vinos-y-modularizacion -->
+        <!-- PROYECTO 23: EDA-clasificacion-de-vinos-y-modularizacion -->
         <article class="proyecto-card" data-categoria="mlops" data-keywords="python scikit-learn eda modularizacion machine learning clasificacion multiclase vinos reproducibilidad">
             <div>
                 <div class="card-header">
@@ -647,7 +672,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 23: Mind-Patch -->
+        <!-- PROYECTO 24: Mind-Patch -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="javascript ia cognitiva tamizaje digital salud mental healthtech web app deteccion temprana">
             <div>
                 <div class="card-header">
@@ -669,7 +694,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 24: eventos-app -->
+        <!-- PROYECTO 25: eventos-app -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="javascript react 19 vite 8 react router jspdf nodejs express 5 postgresql sqlite jwt bcrypt crm eventos cotizaciones">
             <div>
                 <div class="card-header">
@@ -693,7 +718,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 25: bazar-online -->
+        <!-- PROYECTO 26: bazar-online -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="javascript react 19 vite 8 lucide css3 glassmorphism ecommerce spa tienda online carrito">
             <div>
                 <div class="card-header">
@@ -716,7 +741,7 @@
             </div>
         </article>
 
-        <!-- PROYECTO 26: Slots -->
+        <!-- PROYECTO 27: Slots -->
         <article class="proyecto-card" data-categoria="apps" data-keywords="python pygame tkinter pillow simulador 60 fps casino graficos arquitectura motor dual desktop">
             <div>
                 <div class="card-header">
